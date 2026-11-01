@@ -109,7 +109,7 @@ public class SplashPresenter extends BasePresenter<SplashView> {
     }
 
     private void runPerViewTasks() {
-        Utils.postDelayed(mCheckForUpdatesTask, UPDATES_CHECK_DELAY_MS);
+        // Utils.postDelayed(mCheckForUpdatesTask, UPDATES_CHECK_DELAY_MS); // close auto update
         Utils.updateRemoteControlService(getContext());
 
         checkMasterPassword(() -> applyNewIntent(getView().getNewIntent()));
